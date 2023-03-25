@@ -10,7 +10,7 @@ Kōhei Horikoshi, Shueisha, Viz Media, and many other contributors are the creat
 
 Inspiration for many of the mechanics featured in this system comes from those developed by the forum-based role-playing community found at http://myheroacademiarp.com.
 
-*Juanito Marquez first drafted the Path of a Hero* as an unfinished and unpolished prototype system.
+Juanito Marquez first drafted *The Path of a Hero* as an unfinished and unpolished prototype system.
 
 Playtesters that provided feedback pivotal to the development of the system (in alphabetical order) include: 
 
