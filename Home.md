@@ -15,11 +15,13 @@ Juanito Marquez first drafted *The Path of a Hero* as an unfinished and unpolish
 Playtesters that provided feedback pivotal to the development of the system (in alphabetical order) include: 
 
 * Caleb Brown
+* Canon Reece
 * David Carey
 * David Goforth
 * Deborah Fiddler
 * Erik Nieman
 * Grayson Henderson
+* Nathan Brown
 * Nathan Goforth
 * Trey Reynolds
 
