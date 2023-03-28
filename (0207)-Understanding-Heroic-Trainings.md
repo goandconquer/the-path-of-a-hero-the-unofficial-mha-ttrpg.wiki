@@ -79,7 +79,8 @@ The tumultuous environment of an active disaster scene can render even strong sp
 As a fledgling hero, you've used the presence of good people as a genuine motivation to press on harder. For each round of combat with civilians nearby, attacks made against you, up to the number of civilians within a number of meters equal to the Rank of your Speed, have disadvantage for that round. If a civilian leave the area or you move too far away, that number is re-evaluated at the start of the next round of combat.
 
 **\[2 EP\] Brass Knuckles**
-A good hero relies on nothing more than their strength. When you make an attack against an enemy without a gadget or a weapon, you gain a +3 to hit and an extra die of damage.
+
+Some heroes rely solely on their physical strength in combat. When using a Physical Technique to attack an enemy without a gadget or weapon, the hero gains a +3 bonus on rolls to hit and an additional damage die for that attack.
 
 **\[3 EP\] Thug Slugger**
 A high-quality hero is worth its weight in villains. When in combat, if you (and your team) are outnumbered, you gain an additional damage die that scales according to the number of opponents you are outnumbered. For 1 opponent, you gain a d4. For 2, gain a d6. For 3, gain a d8. For 4, gain a d10. For 5, gain a d12. For 6 or more, gain a d20. This bonus is applied to all attacks you make.
