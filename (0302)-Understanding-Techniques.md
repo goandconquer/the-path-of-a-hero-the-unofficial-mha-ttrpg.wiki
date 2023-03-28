@@ -35,6 +35,16 @@ A Buff Technique could influence any statistic or mechanic at the Gamemaster's d
 # Immobilization Techniques
 
 # Area of Effect Techniques
+
+| Rank | Damage | Units Effected |
+|------|--------|----------------|
+| E    | 3      | 2              |
+| D    | 3d4    | 3              |
+| C    | 3d6    | 5              |
+| B    | 3d8    | 9              |
+| A    | 3d10   | 13             |
+| S    | 3d12   | 20             |
+
 ## Auras
 
 # Synchronization Techniques
