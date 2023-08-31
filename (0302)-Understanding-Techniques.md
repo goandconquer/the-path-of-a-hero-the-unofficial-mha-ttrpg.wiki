@@ -1,5 +1,3 @@
-# Trained Techniques
-
 # Freeform Techniques
 
 # Physical Techniques
