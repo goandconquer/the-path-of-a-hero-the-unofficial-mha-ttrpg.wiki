@@ -7,9 +7,6 @@
 # Quirk Techniques
 
 ## Transformation Techniques
-Every character with a Transformation Quirk must have a corresponding technique defining their move between their active and inactive transformation states. This technique does not count against your total number of Technique Points but must be defined for the Transformation Quirk to be valid.
-
-Activating a transformation technique costs a number of Limit Points equal to the Control Rank. Concentrating on the active transformation state costs the same amount of Limit Points every round. If a character is ever rendered incapacitated or Quirk Exhausts while in their active transformation state, they immediately lose concentration on their active transformation state and revert to their inactive transformation state. If a character Quirk Exhausts, they cannot concentrate on their active transformation state again until they have replenished their Limit Pool to its maximum value.
 
 # Gadget Techniques
 
