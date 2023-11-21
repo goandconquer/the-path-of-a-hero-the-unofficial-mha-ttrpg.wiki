@@ -17,16 +17,6 @@
 ## Mental Healing Techniques
 Temporary Hit Points
 
-# Buff Techniques
-
-A Buff Technique is any technique that, when activated, enhances the Skill or Damage Output of a target, which could be oneself. The measure of the enhancement received is determined by the Rank of the technique.
-
-The appropriate table and rules determine the cost of activating a Buff Technique (or "Activation Cost"). The cost of maintaining a Buff Technique (or "Maintenance Cost") is half the Activation Cost. It is levied at the start of the character's turn who activated the technique if they have chosen to maintain the effects. If the character chooses to dismiss the effects of the technique, then the Maintenence Cost is not levied. However, the character must pay the full Activation Cost the next time the Buff Technique is used.
-
-A Buff Technique could influence any statistic or mechanic at the Gamemaster's discretion. However, the benefits available to any Buff Technique are described in the series of tables provided in this document.
-
-# Debuff Techniques
-
 # Immobilization Techniques
 
 # Area of Effect Techniques
